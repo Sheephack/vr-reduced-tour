@@ -10,8 +10,3 @@ Thumbs.db
 .idea/
 *.map
 *.zip
-
-# Media supplied separately for local tour playback
-/docs/images/*.jpg
-/docs/video/
-/docs/audio/

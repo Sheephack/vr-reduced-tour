@@ -1,16 +1,16 @@
 # Reduced Tour · A 360° factory visit
 
-[Play the scene four game](https://sheephack.github.io/vr-reduced-tour/)
+[Start the full 360° tour](https://sheephack.github.io/vr-reduced-tour/)
 
-A five-scene WebXR visit to a confectionery factory. The public preview opens the interactive game from scene four. Choose four illustrated cards in the right order to make a chocolate-covered wafer. The game and tour are in Spanish.
+Visit a confectionery factory in five panoramic scenes. Watch the production video, then put four illustrated steps in order to make a chocolate-covered wafer. The tour works in a desktop browser and supports immersive WebXR. The interface, narration, and game are in Spanish.
 
-The repository includes the tour code and interface. The factory photographs, narrated video, and background music are excluded from this repository.
+[Play the game on its own](https://sheephack.github.io/vr-reduced-tour/game.html)
 
 ## Portfolio adaptation
 
 I developed the original experience from a supplied visual design. My work included scene navigation, the in-world interface, media playback, the sequencing game, and browser and WebXR controls. I adapted the artwork, packaging, text, and video for this portfolio version to keep the original brand and product unnamed.
 
-## Controls for the full tour
+## Explore the factory
 
 - On desktop, select **Comenzar**, drag to look around, and click the arrows to move. The sound icon controls background music.
 - Open the video in the second scene. The music is muted while the narrator explains the process. Close the video to continue.
@@ -21,19 +21,18 @@ The immersive controls were tested in an emulated headset. Physical headset test
 
 ## Run locally
 
-From the repository root, start a local server and open the [game](http://localhost:8000/docs/). The site loads scene data and HTML fragments over HTTP.
+From the repository root, start a local server and open the [tour](http://localhost:8000/) or the [standalone game](http://localhost:8000/game.html). Scene data and HTML fragments load over HTTP.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+python -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
-
-For the [full tour](http://localhost:8000/tour.html), supply the five equirectangular panoramas in `docs/images/` (`14.jpg`, `15.jpg`, `17.jpg`, `18.jpg`, `34.jpg`), `docs/video/main-video.mp4`, and `docs/audio/ambiente.mp3`. These files are ignored by Git.
 
 ## Project structure
 
-- `tour.html`, `docs/main.css` and `docs/script.js` contain the scene, styles and interaction logic.
-- `docs/index.html` is the standalone game preview. It shares `docs/game.js`, the HTML fragment, scene data, and artwork with the tour.
+- `docs/index.html`, `docs/main.css` and `docs/script.js` contain the scene, styles and interaction logic.
+- `docs/game.html` opens the standalone game. It shares `docs/game.js`, the HTML fragment, scene data, and artwork with the tour.
 - `docs/data/` contains the scene configuration and interface fragments.
-- `docs/images/` contains the interface artwork.
+- `docs/images/` contains the five panoramas and interface artwork.
+- `docs/video/` and `docs/audio/` contain the edited video and original background music.
 
 GitHub Pages serves `/docs` on `main`. No build step is required. The tour uses [A-Frame](docs/vendor/LICENSE-aframe.txt), [HTML Embed](docs/vendor/LICENSE-htmlembed.txt) and [Poppins](docs/src/fonts/OFL.txt). The bundled HTML Embed component resolves assets using the document base URL and checks that panels are still mounted before drawing them.

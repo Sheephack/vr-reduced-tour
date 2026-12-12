@@ -1,70 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <base href="./docs/">
-    <title>Recorrido de fábrica</title>
-
-    <script src="vendor/aframe.js"></script>
-    <script src="vendor/htmlembed.js"></script>
-    <script src="game.js"></script>
-    <script src="script.js"></script>
-    <link rel="stylesheet" href="main.css">
-
-
-
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url=./docs/">
+  <title>Recorrido de fábrica</title>
 </head>
 <body>
-    <a-scene renderer="antialias: true">
-        <a-assets timeout="1">
-          <img id="scene1Sky" src="images/14.jpg">
-          <img id="scene2Sky" src="images/15.jpg">
-          <img id="scene3Sky" src="images/17.jpg">
-          <img id="scene4Sky" src="images/18.jpg">
-          <img id="scene5Sky" src="images/34.jpg">
-          <img id="hotspot" src="images/hotspot.png">
-          <img id="hotspot-video" src="images/video-hotspot-full@3x.png">
-          <img id="hotspot-game" src="images/hotspot-juego-full@3x.png">
-          <img id="poi" src="images/PoI.png">
-          <img id="cross" src="images/cerrar-video-full@3x.png">
-          <img id="sign" src="images/cartel-linea-04.png">
-          <img id="tooltip1" src="images/cta-continuar@3x.png">
-          <img id="tooltip2" src="images/cta-volver@3x.png">
-          <img id="tooltip3" src="images/cta-play@3x.png">
-          <img id="tooltip4" src="images/cta-juego@3x.png">
-          <img id="tooltip5" src="images/cta-cerrar@3x.png">
-          <img id="hud1" src="images/hud-elements/hud-scene1.png">
-          <img id="hud2" src="images/hud-elements/hud-scene2.png">
-          <img id="hud3" src="images/hud-elements/hud-scene3.png">
-          <img id="hud4" src="images/hud-elements/hud-scene4.png">
-          <img id="hud-video" src="images/hud-elements/hud-video.png">
-          <video id="main-video" preload="auto" src="video/main-video.mp4" loop="true" controls crossOrigin="anonymous" ></video>
-        </a-assets>
-        <a-entity id="cameraRig" rotation="0 180 0">
-          <a-camera id="camera">
-            <!-- <a-entity id="hud" position="0 -0.3 -1" geometry="primitive: plane; width: 0.3; height: 0.1" material="color: #FFF">
-              <a-text id="muteButton" value="Mute Music" align="center" color="#000" width="2" position="0 0 0.01"></a-text>
-            </a-entity> -->
-            <a-entity id="hud" position="0 -0.4 -1">
-            </a-entity>
-          </a-camera>
-          <a-entity id="mouseCursor" cursor="rayOrigin: mouse" raycaster="objects: .screen"></a-entity>
-          <a-entity laser-controls raycaster="objects: .screen;"></a-entity>
-        </a-entity>
-
-        <!-- Primera escena panorámica -->
-        <a-entity >
-          <a-sky id="scene1" src="#scene1Sky" visible="true"></a-sky>
-          <a-sky id="scene2" src="#scene2Sky" rotation="0 90 0" visible="false"></a-sky>
-          <a-sky id="scene3" src="#scene3Sky" visible="false"></a-sky>
-          <a-sky id="scene4" src="#scene4Sky" visible="false"></a-sky>
-          <a-sky id="scene5" src="#scene5Sky" visible="false"></a-sky>
-          <audio id="backgroundSound" src="audio/ambiente.mp3" loop></audio>
-          <a-entity id="hotspotsContainer"></a-entity>
-        </a-entity>
-      </a-scene>
-      <div id="soundControl" class="sound-control"><img src="images/volume_up.svg" alt=""></div>
-
+  <a href="./docs/">Iniciar recorrido</a>
 </body>
 </html>
