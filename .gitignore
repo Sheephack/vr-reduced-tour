@@ -1,0 +1,17 @@
+node_modules/
+.cache/
+coverage/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.map
+*.zip
+
+# Media supplied separately for local tour playback
+/docs/images/*.jpg
+/docs/video/
+/docs/audio/

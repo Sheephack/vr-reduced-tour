@@ -1,0 +1,514 @@
+/* CSS Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  border: none;
+  background: unset;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("src/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+.sound-control {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  padding: 10px;
+  cursor: pointer;
+}
+.sound-control img {
+  width: 50px;
+  color: #fff;
+}
+
+.no-pointer {
+  pointer-events: none;
+}
+
+.containerInternal {
+  width: 882px;
+  font-family: "Poppins";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.containerInternal .welcome-upper {
+  background-image: url("./images/instructionsFragment/modal-bienvenidos-1.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  height: 406px;
+  width: 882px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.containerInternal .welcome-upper .welcome-image {
+  position: absolute;
+  top: 27px;
+  left: 160px;
+}
+.containerInternal .welcome-upper .welcome-text {
+  width: 607px;
+  text-align: center;
+  font-family: "Poppins";
+  font-size: 24px;
+  color: #39509e;
+  font-weight: 600;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  position: relative;
+  top: 85px;
+}
+.containerInternal .welcome-instructions {
+  background-image: url("./images/instructionsFragment/indicacion-1-control-vr.png");
+  background-repeat: no-repeat;
+  width: 847px;
+  height: 419px;
+  margin-top: 10px;
+  position: relative;
+  left: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.containerInternal .welcome-instructions .instructions-title {
+  width: 398px;
+  height: 36px;
+  margin-top: 38px;
+  font-family: Poppins;
+  font-size: 24px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  text-align: center;
+  color: #004d95;
+}
+.containerInternal .welcome-instructions .trigger {
+  width: 300px;
+  bottom: 70px;
+  left: 10px;
+  position: absolute;
+  flex-grow: 0;
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  text-align: center;
+  color: #004d95;
+}
+.containerInternal .welcome-instructions .trigger .special-text {
+  display: block;
+  color: #63a7dc;
+  padding: 0 50px;
+}
+.containerInternal .welcome-instructions .menu-button {
+  width: 205px;
+  height: 24px;
+  flex-grow: 0;
+  position: absolute;
+  top: 75px;
+  right: 40px;
+  margin: 105px 0 72px 309px;
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  text-align: center;
+  color: #004d95;
+}
+.containerInternal #beginButton {
+  width: 838px;
+  height: 114px;
+  cursor: pointer;
+  margin-top: 35px;
+  background-image: url("./images/instructionsFragment/cta-comenzar-default.png");
+  background-repeat: no-repeat;
+}
+.containerInternal #beginButton:hover {
+  background-image: url("./images/instructionsFragment/cta-comenzar-hover.png");
+  background-repeat: no-repeat;
+}
+.containerInternal #beginButton:active {
+  background-image: url("./images/instructionsFragment/cta-comenzar-press.png");
+  background-repeat: no-repeat;
+}
+
+.container-instructions-review {
+  width: 882px;
+  font-family: "Poppins";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.container-instructions-review .review-instructions {
+  background-image: url("images/instructionsFragment/indicacion-1-control-vr.png");
+  background-repeat: no-repeat;
+  width: 847px;
+  height: 419px;
+  margin-top: 10px;
+  position: relative;
+  left: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container-instructions-review .review-instructions .review-title {
+  width: 398px;
+  height: 36px;
+  margin-top: 38px;
+  font-family: Poppins;
+  font-size: 24px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  text-align: center;
+  color: #004d95;
+}
+.container-instructions-review .review-instructions .trigger {
+  width: 300px;
+  bottom: 70px;
+  left: 10px;
+  position: absolute;
+  flex-grow: 0;
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  text-align: center;
+  color: #004d95;
+}
+.container-instructions-review .review-instructions .trigger .special-text {
+  display: block;
+  color: #63a7dc;
+  padding: 0 50px;
+}
+.container-instructions-review .review-instructions .menu-button {
+  width: 205px;
+  height: 24px;
+  flex-grow: 0;
+  position: absolute;
+  top: 75px;
+  right: 40px;
+  margin: 105px 0 72px 309px;
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0.45px;
+  text-align: center;
+  color: #004d95;
+}
+.container-instructions-review #review-button {
+  width: 838px;
+  height: 114px;
+  cursor: pointer;
+  margin-top: 35px;
+  background-image: url("./images/instructionsFragment/cta-continuar-default.png");
+  background-repeat: no-repeat;
+}
+.container-instructions-review #review-button:hover {
+  background-image: url("./images/instructionsFragment/cta-continuar-hover.png");
+  background-repeat: no-repeat;
+}
+.container-instructions-review #review-button:active {
+  background-image: url("./images/instructionsFragment/cta-continuar-press.png");
+  background-repeat: no-repeat;
+}
+
+.container-end-modal {
+  width: 882px;
+  font-family: "Poppins";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.container-end-modal .end-upper {
+  background-image: url("./images/end/modal-gracias-por-visitarnos.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  height: 468px;
+  width: 847px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.container-end-modal .end-upper .end-image {
+  position: relative;
+  top: 50px;
+}
+.container-end-modal .end-bottom #endButton {
+  width: 838px;
+  height: 114px;
+  cursor: pointer;
+  margin-top: 39px;
+  background-image: url("./images/end/cta-volver-al-inicio-default.png");
+  background-repeat: no-repeat;
+}
+.container-end-modal .end-bottom #endButton:hover {
+  background-image: url("./images/end/cta-volver-al-inicio-hover.png");
+  background-repeat: no-repeat;
+}
+.container-end-modal .end-bottom #endButton:active {
+  background-image: url("./images/end/cta-volver-al-inicio-press.png");
+  background-repeat: no-repeat;
+}
+
+.hud-container {
+  background-image: url("./images/follow-arrow/modal-instruccion.png");
+  background-position: bottom right;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 587px;
+  height: 160px;
+}
+.hud-container .hud-text {
+  font-family: "Poppins";
+  font-size: 18px;
+  font-weight: 600;
+  color: #004d95;
+  text-align: center;
+  letter-spacing: 0.45px;
+  position: relative;
+  top: 27px;
+  left: 27px;
+  padding: 20px 50px;
+}
+
+.gameContainerInternal {
+  width: 1218px;
+  font-family: "Poppins";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.gameContainerInternal .game-upper {
+  background-image: url("./images/game/marco.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  height: 594px;
+  width: 1194px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.gameContainerInternal .game-upper .game-title {
+  position: relative;
+  width: 100%;
+  height: 147px;
+}
+.gameContainerInternal .game-upper .game-title .title-image {
+  position: relative;
+  top: 10px;
+  left: 180px;
+}
+.gameContainerInternal .game-upper .game-title .game-close-button {
+  position: absolute;
+  z-index: 10000;
+  right: 0;
+  top: 40px;
+  cursor: pointer;
+}
+.gameContainerInternal .game-upper .game-targets {
+  display: flex;
+  justify-content: space-between;
+  height: 260px;
+  width: 913.5px;
+  margin-top: 45px;
+  font-family: "Segoe Print", cursive;
+  font-weight: 400;
+  font-size: 50px;
+  color: #004d95;
+}
+.gameContainerInternal .game-upper .game-targets div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.gameContainerInternal .game-upper .game-targets div p:first-child {
+  align-self: flex-start;
+}
+.gameContainerInternal .game-upper .game-targets .active-card {
+  min-width: 214px;
+  max-width: 214px;
+  height: 214px;
+}
+.gameContainerInternal .game-upper .game-targets .placeholder-card {
+  min-width: 214px;
+  max-width: 214px;
+  height: 214px;
+}
+.gameContainerInternal .game-upper .game-targets .selected-card-text {
+  max-width: 214px;
+  font-family: "Poppins";
+  text-transform: uppercase;
+  color: #004d95;
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 600;
+  text-align: center;
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+.gameContainerInternal .game-upper #undo-button {
+  display: none;
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  background-image: url("./images/game/restart-boton.png");
+  background-repeat: no-repeat;
+  width: 60px;
+  height: 60px;
+}
+.gameContainerInternal .game-options {
+  background-color: #fff;
+  border: #004d95 1px solid;
+  border-radius: 20px;
+  width: 1194px;
+  height: 284px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 151px;
+  align-items: center;
+}
+.gameContainerInternal .game-options .game-item {
+  width: 197px;
+  height: 234px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.gameContainerInternal .game-options .game-item img {
+  width: 160px;
+  height: 160px;
+}
+.gameContainerInternal .game-options .game-item p {
+  font-family: "Poppins";
+  text-transform: uppercase;
+  color: #004d95;
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 600;
+  text-align: center;
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+.gameContainerInternal .game-options .success-title, .gameContainerInternal .game-options .failure-title {
+  font-size: 60px;
+  color: #004d95;
+  text-align: center;
+  font-family: "Segoe Print", cursive;
+}
+.gameContainerInternal .game-options .success-paragraph, .gameContainerInternal .game-options .failure-paragraph {
+  font-size: 50px;
+  color: #004d95;
+  text-align: center;
+  font-family: "Segoe Print", cursive;
+}
+.gameContainerInternal .returnButtonContainer {
+  display: none;
+}
+.gameContainerInternal .returnButtonContainer #returnButton {
+  width: 838px;
+  height: 114px;
+  cursor: pointer;
+  margin-top: 35px;
+  background-image: url("./images/game/cta-continuar-default.png");
+  background-repeat: no-repeat;
+}
+.gameContainerInternal .returnButtonContainer #returnButton:hover {
+  background-image: url("./images/game/cta-continuar-hover.png");
+  background-repeat: no-repeat;
+}
+.gameContainerInternal .returnButtonContainer #returnButton:active {
+  background-image: url("./images/game/cta-continuar-press.png");
+  background-repeat: no-repeat;
+}
+.gameContainerInternal .restartButtonContainer {
+  display: none;
+}
+.gameContainerInternal .restartButtonContainer #restartButton {
+  width: 838px;
+  height: 114px;
+  cursor: pointer;
+  margin-top: 35px;
+  background-image: url("./images/game/cta-volver-a-empezar-default.png");
+  background-repeat: no-repeat;
+}
+.gameContainerInternal .restartButtonContainer #restartButton:hover {
+  background-image: url("./images/game/cta-volver-a-empezar-hover.png");
+  background-repeat: no-repeat;
+}
+.gameContainerInternal .restartButtonContainer #restartButton:active {
+  background-image: url("./images/game/cta-volver-a-empezar-press.png");
+  background-repeat: no-repeat;
+}

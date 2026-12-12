@@ -1,0 +1,352 @@
+{
+    "scenes": {
+        "scene1": {
+          "groups": [
+            {
+                "id": "s1h1",
+                "type": "hotspot",
+                "description": "To Scene 2",
+                "cursorListener":"scene: scene2",
+                "class": "screen",
+                "entityPosition": "7 1 -0.2", 
+                "entityRotation": "0 90 225",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip1; tooltipRotation: 0 180 225; tooltipPosition: -0.7 -0.7 0"
+            },
+            {
+                "id": "reviewPOI",
+                "type": "poi",
+                "description": "Instructions POI",
+                "class": "screen",
+                "entityPosition": "-4 0 5",
+                "entityRotation": "0 135 0",
+                "imgSrc": "#poi"
+            },
+            {
+                "id": "instructionsPOI",
+                "type": "initContainer",
+                "description": "Instructions PopUp",
+                "isHtml":"ppu:256",
+                "class": "screen",
+                "entityPosition": "0 2 3",
+                "entityRotation": "0 180 0",
+                "entityVRPosition": "0 2 8",
+                "routeToHtml": "data/fragments/instructions.html"
+            },
+            {
+                "id": "reviewInstructions",
+                "type": "htmlContainer",
+                "description": "Review Instructions PopUp",
+                "isHtml":"ppu:256",
+                "class": "screen",
+                "entityPosition": "-2.5 2 2",
+                "entityRotation": "0 135 0",
+                "routeToHtml": "data/fragments/instructions-review.html"
+            },
+            {
+                "id": "lineSign",
+                "type": "deco",
+                "description": "Cartel de Linea de Obleas",
+                "class": "screen",
+                "entityPosition": "-4 3 -0.7",
+                "entityRotation": "0 90 0",
+                "imgSrc": "#sign"
+            },
+            {
+              "id": "follow-arrow",
+              "type": "hud",
+              "description": "Follow Arrow HUD Element",
+              "isHtml":"ppu:700",
+              "entityPosition": "0 0 0.01",
+              "entityRotation": "0 0 0.01",
+              "class": "screen",
+              "transparent": "true",
+              "alpha-test": "1",
+              "imgSrc": "#hud1",
+              "hudText": "GIRA HACIA LA IZQUIERDA Y HACE CLICK A LA <img src='images/flecha.png' style='width: 25px; height: 25px;'> PARA IR A LA SIGUIENTE FASE"
+            }
+          ],
+          "coordinates": {
+            "entry": {
+              "x": 100,
+              "y": 200
+            },
+            "exit": {
+              "x": 300,
+              "y": 400
+            }
+          }
+        },
+        "scene2": {
+          "groups": [
+            {
+                "id": "s2h1",
+                "type": "hotspot",
+                "description": "To Scene 3",
+                "cursorListener":"scene: scene3",
+                "class": "screen hidable",
+                "entityPosition": "9 1 2", 
+                "entityRotation": "0 270 90",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip1; tooltipRotation: 0 0 270; tooltipPosition: 0.8 0 0"
+            },
+            {
+                "id": "s2h2",
+                "type": "hotspot",
+                "description": "Back To Scene 1",
+                "cursorListener":"scene: scene1",
+                "class": "screen hidable",
+                "entityPosition": "-6 1 0", 
+                "entityRotation": "0 270 225",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip2; tooltipRotation: 0 180 225; tooltipPosition: -0.7 -0.7 0"
+            },
+            {
+                "id": "videoPOI",
+                "type": "videoPoi",
+                "description": "Video POI",
+                "class": "screen",
+                "entityPosition": "0 0.25 5",
+                "entityNewPosition": "0 -1.25 5",
+                "entityRotation": "0 180 0 ",
+                "imgSrc": "#hotspot-video"
+            },
+            {
+                "id": "videoExternal",
+                "type": "video",
+                "description": "Video PopUp",
+                "internalID": "videoContainer",
+                "class": "screen",
+                "entityPosition": "0 2 3",
+                "entityRotation": "0 180 0",
+                "videoSrc": "#main-video",
+                "width": "6",
+                "height": "3.375"
+            },
+            {
+              "id": "watch-video",
+              "type": "hud",
+              "description": "Watch Video HUD Element",
+              "isHtml":"ppu:700",
+              "entityPosition": "0 0 0.01",
+              "entityRotation": "0 0 0.01",
+              "class": "screen",
+              "transparent": "true",
+              "alpha-test": "1",
+              "imgSrc": "#hud2",
+              "hudText": "GIRA HACIA LA DERECHA Y HACE CLIC AL VIDEO <img src='images/hotspot-video.png' style='width: 25px; height: 25px;'>."
+            },
+            {
+              "id": "close-video",
+              "type": "on-demand-hud",
+              "description": "Close Video HUD Element",
+              "isHtml":"ppu:700",
+              "entityPosition": "0 0 0.01",
+              "entityRotation": "0 0 0.01",
+              "class": "screen",
+              "transparent": "true",
+              "alpha-test": "1",
+              "imgSrc": "#hud-video",
+              "hudText": "GIRA HACIA LA DERECHA Y HACE CLIC AL VIDEO <img src='images/hotspot-video.png' style='width: 25px; height: 25px;'>."
+            }
+          ],
+          "coordinates": {
+            "entry": {
+              "x": 150,
+              "y": 250
+            },
+            "exit": {
+              "x": 350,
+              "y": 450
+            }
+          }
+        },
+        "scene3": {
+          "groups": [
+            {
+                "id": "s3h1",
+                "type": "hotspot",
+                "description": "To Scene 4",
+                "cursorListener":"scene: scene4",
+                "class": "screen",
+                "entityPosition": "0 0 6", 
+                "entityRotation": "0 0 225",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip1; tooltipRotation: 0 180 225; tooltipPosition: -0.7 -0.7 0"
+            },
+            {
+                "id": "s3h2",
+                "type": "hotspot",
+                "description": "Back To Scene 2",
+                "cursorListener":"scene: scene2",
+                "class": "screen",
+                "entityPosition": "6 0 -1", 
+                "entityRotation": "0 90 135",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip2; tooltipRotation: 0 180 135; tooltipPosition: 0.7 -0.7 0"
+            },
+            {
+              "id": "watch-video",
+              "type": "hud",
+              "description": "Watch Video HUD Element",
+              "isHtml":"ppu:700",
+              "entityPosition": "0 0 0.01",
+              "entityRotation": "0 0 0.01",
+              "class": "screen",
+              "transparent": "true",
+              "alpha-test": "1",
+              "imgSrc": "#hud3",
+              "hudText": "GIRA A LA DERECHA Y CONTINÚA TU RECORRIDO HACIENDO CLIC A LA <img src='images/flecha.png' style='width: 25px; height: 25px;'>."
+            }
+          ],
+          "coordinates": {
+            "entry": {
+              "x": 120,
+              "y": 220
+            },
+            "exit": {
+              "x": 320,
+              "y": 420
+            }
+          }
+        },
+        "scene4": {
+          "groups": [
+            {
+                "id": "s4h1",
+                "type": "hotspot",
+                "description": "To Scene 5",
+                "cursorListener":"scene: scene5",
+                "class": "screen",
+                "entityPosition": "0 0 6", 
+                "entityRotation": "0 0 225",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip1; tooltipRotation: 0 180 225; tooltipPosition: -0.7 -0.7 0"
+            },
+            {
+                "id": "s4h2",
+                "type": "hotspot",
+                "description": "Back To Scene 3",
+                "cursorListener":"scene: scene3",
+                "class": "screen",
+                "entityPosition": "0 0 -6", 
+                "entityRotation": "0 180 225",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip2; tooltipRotation: 0 180 225; tooltipPosition: -0.7 -0.7 0"
+            },
+            {
+              "id": "gamePOI",
+              "type": "gamePoi",
+              "description": "Game POI",
+              "class": "screen",
+              "entityPosition": "-6 1 0",
+              "entityRotation": "0 90 0",
+              "imgSrc": "#hotspot-game",
+              "hoverTooltip": "tooltipImage: #tooltip4; tooltipRotation: 0 0 0; tooltipPosition: 0 0.8 0"
+            },
+            {
+              "id": "game",
+              "type": "gameContainer",
+              "description": "Juego de obleas",
+              "isHtml":"ppu:256",
+              "class": "screen",
+              "entityPosition": "-3.5 2 0",
+              "entityRotation": "0 90 0",
+              "routeToHtml": "data/fragments/juego-de-obleas.html"
+            },
+            {
+              "id": "play-game",
+              "type": "hud",
+              "description": "Play the game HUD Element",
+              "isHtml":"ppu:700",
+              "entityPosition": "0 0 0.01",
+              "entityRotation": "0 0 0.01",
+              "class": "screen",
+              "transparent": "true",
+              "alpha-test": "1",
+              "imgSrc": "#hud4",
+              "hudText": "GIRA HACIA LA DERECHA Y JUGÁ CON LAS OBLEAS EN EL BOTÓN <img src='images/hotspot-juego.png' style='width: 25px; height: 25px;'>."
+            }
+          ],
+          "coordinates": {
+            "entry": {
+              "x": 180,
+              "y": 280
+            },
+            "exit": {
+              "x": 380,
+              "y": 480
+            }
+          },
+          "gameInfo":[
+            {
+              "id": "first",
+              "src": "./images/game/ilustracion-armado-de-obleas.png",
+              "text": "Armado <br>de obleas"
+            },
+            {
+              "id": "second",
+              "src": "./images/game/ilustracion-relleno-con-pasta-de-man.png",
+              "text": "Relleno con pasta de maní"
+            },
+            {
+              "id": "third",
+              "src": "./images/game/ilustracion-cobertura-de-chocolate-doble.png",
+              "text": "Cobertura de chocolate doble"
+            },
+            {
+              "id": "fourth",
+              "src": "./images/game/ilustracion-envoltorio.png",
+              "text": "Envoltorio"
+            }
+          ]
+        },
+        "scene5": {
+          "groups": [
+            {
+                "id": "s5h1",
+                "type": "hotspot",
+                "description": "Back To Scene 4",
+                "cursorListener":"scene: scene4",
+                "class": "screen",
+                "entityPosition": "-4 0 0", 
+                "entityRotation": "0 270 45",
+                "imgSrc": "#hotspot",
+                "mouseEnterEvent":"_event: mouseenter; scale: 1.2 1.2 1.2",
+                "mouseLeaveEvent":"_event: mouseleave; scale: 1 1 1",
+                "hoverTooltip": "tooltipImage: #tooltip2; tooltipRotation: 0 180 45; tooltipPosition: 0.7 0.7 0"
+            },
+            {
+              "id": "end",
+              "type": "endModal",
+              "description": "End of the experience",
+              "isHtml":"ppu:256",
+              "class": "screen",
+              "entityPosition": "0 2 3",
+              "entityRotation": "0 180 0",
+              "routeToHtml": "data/fragments/end-modal.html"
+            }
+          ],
+          "coordinates": [
+            {
+              "rotation": "0 85 0",
+              "y": 300
+            }
+          ]
+        }
+      }
+  }
